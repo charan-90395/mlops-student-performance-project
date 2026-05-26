@@ -31,8 +31,7 @@ jobs:
           aws-region: ap-south-1
 
       - name: Pull Data from S3 via DVC
-        run: dvc pull
-
+        run: dvc pull data/student.csv.dvc
       - name: Run DVC Pipeline (Trains Model)
         run: dvc repro
 
